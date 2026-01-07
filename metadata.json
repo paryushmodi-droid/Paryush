@@ -1,0 +1,7 @@
+{
+  "name": "Jarvis Personal Assistant",
+  "description": "A sophisticated AI assistant named Jarvis, developed by Paryush Modi, powered by Gemini 2.5 Native Audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
